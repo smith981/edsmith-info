@@ -3,8 +3,8 @@ export const siteConfig = {
   title: 'Software Engineer',
   tagline: 'Building robust, data-driven web applications since 2007.',
   email: 'ed@edsmith.info',
-  github: 'https://github.com/edsmith',
-  linkedin: 'https://linkedin.com/in/edsmith',
+  github: 'https://github.com/smith981',
+  linkedin: 'https://www.linkedin.com/in/ed-smith-82b5231/',
 }
 
 export const about = [
